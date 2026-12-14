@@ -1,2 +1,2 @@
-mne 1.11.0, numpy 2.2.6, scipy 1.15.3, scikit-learn 1.7.2
-commit b8c3ee25c9b10d7895163bcd36b821d518de7946
+mne 1.13.2, numpy 2.5.5, scipy 1.18.1, scikit-learn 1.10.0
+commit 6c17b56b4be17b1c7d71571a7b767aff04917f32
